@@ -1,0 +1,4 @@
+comment = 'CertVec v2: Native CustomScan + Zero-Duplication Out-of-Core Vector-Collection Operator'
+default_version = '1.0'
+module_pathname = '$libdir/pg_certvec_v2'
+relocatable = true
